@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic English Quiz</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+h1{
+    text-align:center;
+    color:#1e3a8a;
+}
+
+.question{
+    margin-bottom:25px;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.question h3{
+    margin-top:0;
+}
+
+label{
+    display:block;
+    margin:8px 0;
+    cursor:pointer;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+.correct{
+    color:green;
+    font-weight:bold;
+}
+
+.incorrect{
+    color:red;
+    font-weight:bold;
+}
+
+#result{
+    margin-top:20px;
+    padding:20px;
+    font-size:20px;
+    text-align:center;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Academic English Quiz</h1>
+
+    <form id="quizForm">
+
+        <div class="question">
+            <h3>1. The books are ___ the box.</h3>
+            <label><input type="radio" name="q1" value="in"> in</label>
+            <label><input type="radio" name="q1" value="on"> on</label>
+            <label><input type="radio" name="q1" value="near"> near</label>
+        </div>
+
+        <div class="question">
+            <h3>2. The cups are ___ the shelf.</h3>
+            <label><input type="radio" name="q2" value="under"> under</label>
+            <label><input type="radio" name="q2" value="on"> on</label>
+            <label><input type="radio" name="q2" value="opposite"> opposite</label>
+        </div>
+
+        <div class="question">
+            <h3>3. ___ is a photo. (near)</h3>
+            <label><input type="radio" name="q3" value="This"> This</label>
+            <label><input type="radio" name="q3" value="That"> That</label>
+            <label><input type="radio" name="q3" value="Those"> Those</label>
+        </div>
+
+        <div class="question">
+            <h3>4. I like ___ picture. (far)</h3>
+            <label><input type="radio" name="q4" value="This"> This</label>
+            <label><input type="radio" name="q4" value="That"> That</label>
+            <label><input type="radio" name="q4" value="These"> These</label>
+        </div>
+
+        <div class="question">
+            <h3>5. She has ___ cups.</h3>
+            <label><input type="radio" name="q5" value="some"> some</label>
+            <label><input type="radio" name="q5" value="any"> any</label>
+            <label><input type="radio" name="q5" value="was"> was</label>
+        </div>
+
+        <div class="question">
+            <h3>6. Are there ___ glasses?</h3>
+            <label><input type="radio" name="q6" value="some"> some</label>
+            <label><input type="radio" name="q6" value="any"> any</label>
+            <label><input type="radio" name="q6" value="a lot"> a lot</label>
+        </div>
+
+        <div class="question">
+            <h3>7. Tim ___ play the guitar.</h3>
+            <label><input type="radio" name="q7" value="can"> can</label>
+            <label><input type="radio" name="q7" value="can't"> can't</label>
+            <label><input type="radio" name="q7" value="was"> was</label>
+        </div>
+
+        <div class="question">
+            <h3>8. He ___ swim.</h3>
+            <label><input type="radio" name="q8" value="can't"> can't</label>
+            <label><input type="radio" name="q8" value="can"> can</label>
+            <label><input type="radio" name="q8" value="were"> were</label>
+        </div>
+
+        <div class="question">
+            <h3>9. The TV ___ a really good price.</h3>
+            <label><input type="radio" name="q9" value="was"> was</label>
+            <label><input type="radio" name="q9" value="were"> were</label>
+            <label><input type="radio" name="q9" value="can"> can</label>
+        </div>
+
+        <div class="question">
+            <h3>10. They ___ only 65 dollars.</h3>
+            <label><input type="radio" name="q10" value="was"> was</label>
+            <label><input type="radio" name="q10" value="were"> were</label>
+            <label><input type="radio" name="q10" value="can't"> can't</label>
+        </div>
+
+        <div class="question">
+            <h3>11. Picasso was a painter ___ a professor.</h3>
+            <label><input type="radio" name="q11" value="and"> and</label>
+            <label><input type="radio" name="q11" value="but"> but</label>
+            <label><input type="radio" name="q11" value="because"> because</label>
+        </div>
+
+        <div class="question">
+            <h3>12. He could speak well, ___ he couldn't draw well.</h3>
+            <label><input type="radio" name="q12" value="and"> and</label>
+            <label><input type="radio" name="q12" value="but"> but</label>
+            <label><input type="radio" name="q12" value="so"> so</label>
+        </div>
+
+        <div class="question">
+            <h3>13. I wasn't hungry, ___ I didn't have breakfast.</h3>
+            <label><input type="radio" name="q13" value="so"> so</label>
+            <label><input type="radio" name="q13" value="because"> because</label>
+            <label><input type="radio" name="q13" value="and"> and</label>
+        </div>
+
+        <div class="question">
+            <h3>14. I work hard ___ I need money.</h3>
+            <label><input type="radio" name="q14" value="because"> because</label>
+            <label><input type="radio" name="q14" value="so"> so</label>
+            <label><input type="radio" name="q14" value="but"> but</label>
+        </div>
+
+        <button type="button" onclick="gradeQuiz()">Submit Quiz</button>
+
+    </form>
+
+    <div id="result"></div>
+
+</div>
+
+<script>
+
+function gradeQuiz(){
+
+const answers = {
+q1:"in",
+q2:"on",
+q3:"This",
+q4:"That",
+q5:"some",
+q6:"any",
+q7:"can",
+q8:"can't",
+q9:"was",
+q10:"were",
+q11:"and",
+q12:"but",
+q13:"so",
+q14:"because"
+};
+
+let score = 0;
+
+for(let key in answers){
+
+let selected = document.querySelector(`input[name="${key}"]:checked`);
+
+if(selected && selected.value === answers[key]){
+score++;
+}
+
+}
+
+let total = Object.keys(answers).length;
+let percentage = Math.round((score/total)*100);
+
+let message = "";
+
+if(percentage >= 90){
+message = "🏆 Excellent!";
+}
+else if(percentage >= 70){
+message = "👍 Very Good!";
+}
+else{
+message = "📖 Keep studying!";
+}
+
+document.getElementById("result").innerHTML =
+`
+<h2>${message}</h2>
+<p>You scored <strong>${score}</strong> out of <strong>${total}</strong></p>
+<p>Percentage: <strong>${percentage}%</strong></p>
+<button onclick="location.reload()">Try Again</button>
+`;
+
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:'smooth'
+});
+
+}
+
+</script>
+
+</body>
+</html>
